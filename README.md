@@ -1,9 +1,15 @@
+> [!WARNING]
+> **BETA: Nova Display 1.0.1-beta (private test build).** This private repository mirrors `main` of
+> [ArtelTroyard/nova-display](https://github.com/ArtelTroyard/nova-display) for testing 1.0.1 before
+> release. It is not a release channel: nothing here is published to CurseForge, Modrinth or Discord,
+> and the release workflow is removed. Expect bugs; report them on the main repository.
+
 <div align="center">
   <a href="https://github.com/ArtelTroyard/nova-display"><img src="https://raw.githubusercontent.com/ArtelTroyard/nova-display/main/docs/images/nova-display-banner.jpg" width="900" alt="Nova Display: a Minecraft village gathered around a big outdoor screen"></a>
 </div>
 <div align="center">
   <img src="https://img.shields.io/badge/Minecraft-1.18.2--26.4-6c5ce7?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft Version">
-  <img src="https://img.shields.io/badge/Release-1.0.0-510000?style=for-the-badge" alt="Release">
+  <img src="https://img.shields.io/badge/Beta-1.0.1--beta-FFC447?style=for-the-badge" alt="Beta">
   <img src="https://img.shields.io/badge/Mod%20Loader-Fabric%20%7C%20NeoForge%20%7C%20Forge%20%7C%20Paper%20%7C%20Folia-0984e3?style=for-the-badge" alt="Platforms">
   <a href="https://github.com/ArtelTroyard/nova-display#ai-disclosure"><img src="https://img.shields.io/badge/AI-Assisted-e67e22?style=for-the-badge" alt="AI-assisted: see AI disclosure"></a>
 </div>

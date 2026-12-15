@@ -1,6 +1,6 @@
-# Nova Display 1.0.1 (unreleased)
+# Nova Display 1.0.1-beta (private beta)
 
-Not released yet. These changes are on `main` and ship with the next update.
+Beta build of the upcoming 1.0.1 for testing. Not released yet.
 
 ## Upgrading from 1.0.0
 
